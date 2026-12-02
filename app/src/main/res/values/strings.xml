@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Ori</string>
+    <string name="notification_channel_name">Promemoria di Casa</string>
+    <string name="notification_channel_description">Notifiche e briefing vocali al rientro sul Wi-Fi domestico</string>
+</resources>

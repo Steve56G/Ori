@@ -1,0 +1,28 @@
+# Build & Gradle
+*.iml
+.gradle/
+**/build/
+/captures
+.externalNativeBuild/
+.cxx/
+
+# Local & Secret Configurations
+local.properties
+.env
+.env.*
+google-services.json
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ IDEA
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
