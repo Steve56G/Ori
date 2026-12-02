@@ -1,28 +1,159 @@
-# Build & Gradle
+# === Build & Gradle ===
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
 *.iml
+bin/
+gen/
+out/
 .gradle/
+.gradle
+build/
 **/build/
+/*/build/
+/*/*/build
+/*/*/production
 /captures
+captures/
 .externalNativeBuild/
+.externalNativeBuild
 .cxx/
+obj/
+cmake-build-*/
+proguard/
+.navigation/
 
-# Local & Secret Configurations
+# === Local & Secret Configurations ===
 local.properties
+/*/local.properties
 .env
 .env.*
 google-services.json
 *.jks
 *.keystore
+.signing/
+atlassian-ide-plugin.xml
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
 
-# Android Studio / IntelliJ IDEA
+# === Android Studio / IntelliJ IDEA ===
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
+*.ipr
+*.iws
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/dictionaries
+.idea/caches
+.idea/caches/build_file_checksums.ser
+.idea/shelf/
+.idea/.name
+.idea/compiler.xml
+.idea/copyright/profiles_settings.xml
+.idea/encodings.xml
+.idea/misc.xml
+.idea/scopes/scope_settings.xml
+.idea/vcs.xml
+.idea/jsLibraryMappings.xml
+.idea/datasources.xml
+.idea/dataSources.ids
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+.idea/mongoSettings.xml
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/contentModel.xml
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+.idea/**/mongoSettings.xml
+.idea/replstate.xml
+.idea/httpRequests
+.idea/sonarlint
+.idea_modules/
 
-# OS & Logs
+# === Gradle Wrapper ===
+!/gradle/wrapper/gradle-wrapper.jar
+
+# === Java & Archives ===
+*.ctxt
+*.war
+*.ear
+*.jar
+*.nar
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# === Legacy Eclipse ===
+.classpath
+.project
+.cproject
+.settings/
+.mtj.tmp/
+gen-external-apklibs
+
+# === Freeline & fastlane ===
+freeline.py
+freeline/
+freeline_project_description.json
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# === OS & Logs ===
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDouble
+.LSOverride
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+ehthumbs.db
 Thumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
 *.log
